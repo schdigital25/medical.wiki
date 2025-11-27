@@ -1,5 +1,3 @@
-# Nephrology: Caring for Your Kidneys, Caring for Your Health
-
 Our kidneys are small but powerful organs, quietly working around the clock to keep us healthy. Every day, they filter blood, remove toxins, regulate fluids, and maintain the balance of essential minerals. Without them, we wouldn't survive. Nephrology is the medical specialty dedicated to caring for these vital organs and ensuring they continue functioning well.
 
 ## What Does Nephrology Focus On?
