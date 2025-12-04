@@ -39,7 +39,7 @@ Comprehensive diagnostic services: Detailed tests help determine the root causes
 * **Cutting-edge technology:** Advanced equipment for diagnosing and treating reproductive issues ensures the best outcomes.
 
 
-* **Ongoing emotional support: **Infertility can be emotionally taxing, so counseling and support groups are essential for patients and their families.
+* **Ongoing emotional support:** Infertility can be emotionally taxing, so counseling and support groups are essential for patients and their families.
 
 
 Many fertility centers in Noida are known for providing the highest quality of care, but it’s essential to choose the [best IVF center in Noida](https://www.shardacare.com/specialties/obstetrics-and-gynaecology/reproductive-endocrinology-&-infertility) for optimal results. This ensures access to the latest technology, skilled professionals, and a compassionate team dedicated to helping patients achieve their goals.
