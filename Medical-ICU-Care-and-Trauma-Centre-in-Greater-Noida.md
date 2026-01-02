@@ -28,7 +28,7 @@ Cardiovascular emergencies demand rapid stabilization, accurate diagnosis, and c
 
 * Cold, clammy skin with very low pressure
 
-Recovery, Teamwork, and Hope
+## Recovery, Teamwork, and Hope
 
 Severe infections like sepsis can trigger multi-organ dysfunction within hours. Clinicians start early antibiotics, control the infection source, and support blood pressure with fluids and medications. In rare heart or lung collapse, ECMO can provide temporary support while specialists treat the underlying cause.
 
