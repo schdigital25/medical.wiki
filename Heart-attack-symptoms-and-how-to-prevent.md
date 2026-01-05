@@ -30,4 +30,4 @@ Build meals around fruits, vegetables, whole grains, beans, nuts, and lean prote
 * Check key numbers, manage stress, sleep well, keep healthy weight, and limit alcohol.
 
 
-Prevention is not perfection; it is choosing one protective habit, again and again. If you have diabetes, high blood pressure, or high cholesterol, keep regular follow-ups. A visit to the **[best cardiology hospital in noida]**(https://www.shardacare.com/specialties/cardiac-sciences) can turn worry into a clear plan.
+Prevention is not perfection; it is choosing one protective habit, again and again. If you have diabetes, high blood pressure, or high cholesterol, keep regular follow-ups. A visit to the **[best cardiology hospital in noida](https://www.shardacare.com/specialties/cardiac-sciences)** can turn worry into a clear plan.
