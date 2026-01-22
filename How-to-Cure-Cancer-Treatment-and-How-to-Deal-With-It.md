@@ -1,5 +1,5 @@
 Cancer is a battle that brings physical, emotional, and mental challenges. Understanding how to deal with the disease and its treatment is key to the healing journey. Cancer treatment often involves various approaches, each tailored to the patient's specific condition. Knowing your options and having a support system in place can significantly affect your outcomes and emotional well-being.
-Choosing the right hospital for cancer treatment is vital for successful outcomes. The **[best hospital in Greater Noida]**(https://www.shardacare.com/) will provide a comprehensive and personalized approach, helping you through every step of your treatment.
+Choosing the right hospital for cancer treatment is vital for successful outcomes. The **[best hospital in Greater Noida](https://www.shardacare.com/)** will provide a comprehensive and personalized approach, helping you through every step of your treatment.
 
 ## Different Treatment Approaches
 
@@ -17,7 +17,7 @@ Cancer treatment depends on the type, location, and stage of cancer. The primary
 
 While cancer treatment can be aggressive, it’s important to keep in mind that not all cancers can be completely cured. For some, the focus may shift to managing symptoms and extending life while improving quality.
 
-**Visit [Best Emergency & Trauma Care Hospital in Greater Noida]**(https://medium.com/@clapservice/best-emergency-trauma-care-hospital-in-greater-noida-8132a31fc054)
+**Visit [Best Emergency & Trauma Care Hospital in Greater Noida](https://medium.com/@clapservice/best-emergency-trauma-care-hospital-in-greater-noida-8132a31fc054)**
 
 ## How to Deal With Cancer Treatment
 
@@ -36,7 +36,7 @@ The journey doesn’t stop with treatment alone; recovery is equally important. 
 
 In addition to the treatment itself, holistic care plays a crucial role in recovery. Stress reduction techniques such as meditation or yoga can help in regaining mental and physical strength.
 
-If you are seeking specialized cancer care, it's important to find the **[best cancer hospital in Greater Noida]**(https://www.shardacare.com/specialties/oncology). Hospitals offering multidisciplinary care ensure that your unique needs are met with expert advice, from medical oncologists to support services.
+If you are seeking specialized cancer care, it's important to find the **[best cancer hospital in Greater Noida](https://www.shardacare.com/specialties/oncology)**. Hospitals offering multidisciplinary care ensure that your unique needs are met with expert advice, from medical oncologists to support services.
 
 ## The Role of Clinical Trials
 
