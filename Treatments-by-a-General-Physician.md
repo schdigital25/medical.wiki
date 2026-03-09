@@ -5,16 +5,16 @@ Many families visit a **[Super Speciality Hospital in Greater Noida](https://www
 General physicians treat fever, cold, cough, flu, and throat infections. They also care for bronchitis, asthma, and early pneumonia symptoms. Quick treatment can prevent these illnesses from becoming more serious.
 They also manage stomach and digestive problems with patience and care. Common concerns include acidity, indigestion, constipation, and irritable bowel symptoms. Proper advice often brings great comfort to distressed patients.
 Skin problems are also commonly treated by a general physician:
-Rashes
+* Rashes
 
 
-Allergies
+* Allergies
 
 
-Acne
+* Acne
 
 
-Mild skin infections
+* Mild skin infections
 
 
 ## Long-Term Disease Management and Prevention
@@ -25,13 +25,13 @@ A general physician may also help with emotional health concerns:
 Stress-related symptoms
 
 
-Anxiety support
+* Anxiety support
 
 
-Early depression care
+* Early depression care
 
 
-Sleep-related complaints
+* Sleep-related complaints
 
 
 ## Diagnosis, Medicines, and Referrals
