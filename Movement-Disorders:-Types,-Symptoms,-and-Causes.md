@@ -19,7 +19,7 @@ Symptoms can appear in the hands, legs, face, voice, or the whole body. Common s
 
 Emotional distress is also common and deserves equal attention. Patients may feel embarrassed, anxious, or frustrated when movements become hard to control. Families should remember that these symptoms are medical, not personal weakness.
 
-Read also about **[How to Treat Headaches and Migraines](https://www.tumblr.com/medicalblogsnoida/806444750923268096/how-to-treat-headaches-and-migraines?source=share)**
+**Read also about [How to Treat Headaches and Migraines](https://www.tumblr.com/medicalblogsnoida/806444750923268096/how-to-treat-headaches-and-migraines?source=share)**
 
 Doctors look at when symptoms started and how they affect daily activities. They also study family history, medicines, injuries, and associated brain or nerve conditions. This careful evaluation helps identify the exact disorder and guide treatment.
 
