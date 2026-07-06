@@ -13,7 +13,7 @@ Emergency hospitals depend on multiple specialties working under one coordinated
 
 Round-the-clock laboratory services and imaging support are essential for safe emergency functioning. Blood tests, X-rays, CT scans, ultrasound, and ECGs guide urgent decisions with better accuracy. Without these services, treatment becomes slower, riskier, more confusing, and far less precise.
 
-### How Emergency Functioning Works
+## How Emergency Functioning Works
 
 A reliable emergency hospital must connect smoothly with ICU and operation theatre services. Some patients need ventilators, emergency surgery, dialysis, or invasive monitoring within minutes of arrival. Seamless transfer between departments can protect organs, brain function, recovery chances, and survival.
 
@@ -23,11 +23,11 @@ Families also judge hospitals by transparency during frightening, expensive, and
 
 Patients often expect certain core functions from a dependable emergency hospital during crisis. These functions improve safety, speed, accountability, and confidence for families. They also reduce avoidable delays during admission, treatment, and transfer.
 
-* * * * * * * ambulance access and rapid admission
-* * * * * * * blood bank and emergency pharmacy
-* * * * * * * senior specialist availability
-* * * * * * * infection control and clear documentation
-* * * * * * * ventilator, ICU, and procedure support
+* ambulance access and rapid admission
+* blood bank and emergency pharmacy
+* senior specialist availability
+* infection control and clear documentation
+* ventilator, ICU, and procedure support
 
 ## Why Patients Choose Carefully
 
