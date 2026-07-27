@@ -18,13 +18,23 @@ Ultimately, informed healthcare decisions begin with awareness, timely evaluatio
 [Understanding Chemotherapy and the Importance of Choosing the Right Medical Oncology Care](https://medium.com/@clapservice/understanding-chemotherapy-and-the-importance-of-choosing-the-right-medical-oncology-care-13e4d2de472b)
 
 ## Frequently Asked Questions
-Q1. What are the common symptoms of a breast tumor?
+
+**Q1. What are the common symptoms of a breast tumor?**
+
  Common symptoms include a lump in the breast, changes in breast shape, nipple discharge, skin dimpling, or persistent breast pain. Any unusual change should be evaluated by a healthcare professional.
-Q2. When is breast tumor removal surgery recommended?
+
+**Q2. When is breast tumor removal surgery recommended?**
+
  Doctors may recommend breast tumor removal surgery after diagnostic tests confirm that removing the lump is the most appropriate treatment based on its size, location, and characteristics.
-Q3. Is breast cancer surgery always required?
+
+**Q3. Is breast cancer surgery always required?**
+
  Not always. The treatment plan depends on the stage of cancer, overall health, and other medical factors. Some patients may receive medication or other therapies before or after surgery.
-Q4. How long does recovery take after breast surgery?
+
+**Q4. How long does recovery take after breast surgery?**
+
  Recovery varies depending on the type of procedure and individual health. Patients should follow postoperative instructions and attend follow-up appointments.
-Q5. How can breast cancer be detected early?
+
+**Q5. How can breast cancer be detected early?**
+
  Regular breast self-awareness, clinical examinations, and recommended screening tests such as mammography can help identify abnormalities early.
