@@ -34,14 +34,15 @@ It is also important to maintain clear communication with doctors, understand th
 Read also about [Bone Marrow Transplant Considerations in Multiple Myeloma Care](https://justpaste.it/fbvst)
 
 ## Frequently Asked Questions (FAQ)
-** What services should a super speciality hospital in Greater Noida provide?**
+**What services should a super speciality hospital in Greater Noida provide?**
 
 **Answer:** A super speciality hospital should provide access to multiple medical departments, advanced diagnostic facilities, specialist doctors, emergency services, and coordinated patient care. For complex conditions, having different specialists working together can help in better evaluation and treatment planning.
+
 **How do I choose the right hospital for advanced medical treatment?**
 
 **Answer:** Patients should consider factors such as specialist experience, available medical departments, diagnostic technology, emergency support, infection control practices, and post-treatment care facilities. The right choice depends on individual medical requirements and professional recommendations.
 
-** What is bone marrow transplant for multiple myeloma?**
+**What is bone marrow transplant for multiple myeloma?**
 
 **Answer:** A bone marrow transplant for multiple myeloma is a treatment approach that involves replacing damaged or unhealthy blood-forming cells with healthy stem cells. In many cases, doctors may consider stem cell transplantation as part of a personalised treatment plan after evaluating the patient's health condition.
 
